@@ -1,0 +1,282 @@
+[
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "symptoms",
+  "question": "common rust wali makai dikhne mein kesi hoti"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "causes",
+  "question": "makai theek thaak thi phir rust kahan se tapak para"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "treatment",
+  "question": "rust walay makai k khet ko bachaun to bachaun kese"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "prevention",
+  "question": "agli makai lagane se pehle rust ka kia bandobast karun"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "symptoms",
+  "question": "black rot ko dusri bemariyon se alag kese pehchanun"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "causes",
+  "question": "angoor mein black rot paida hone ka sabab btayen ustad"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "treatment",
+  "question": "black rot lag chuka angoor ko, ab aage kia karna hai"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "prevention",
+  "question": "black rot dobara angoor ko na pakre uska hal"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "symptoms",
+  "question": "malta greening ka shikar hai ya nahi ye kese dekhun"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "causes",
+  "question": "greening malte tak pohanchti kese hai"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "treatment",
+  "question": "greening wala malta kaat dun ya bach sakta hai"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "prevention",
+  "question": "mere baki malte greening se bache rahen is k liye kia karun"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "symptoms",
+  "question": "aalu mein early blight shuru ho to pattay pe kia banta hai"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "causes",
+  "question": "early blight ka zimmedar kon hai mitti ya mausam"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "treatment",
+  "question": "aalu k pattay early blight se sookh rahe koi totka ya ilaj"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "prevention",
+  "question": "early blight se pehle hi bachne k liye aalu wale kia karte"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "symptoms",
+  "question": "powdery mildew kaddu pe kis shakal mein nazar aati"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "causes",
+  "question": "kaddu ko powdery mildew kin halaat mein pakarti hai"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "treatment",
+  "question": "safed powder wali bemari kaddu se khatam karni hai kese karun"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "prevention",
+  "question": "kaddu dobara beejne hain powdery mildew na ho koi nuskha"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "symptoms",
+  "question": "tamatar pe septoria k daagh kis tarah k hote"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "causes",
+  "question": "septoria aane ki waja samajh nahi aa rahi"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "treatment",
+  "question": "tamatar septoria se bhar gaye hain koi rasta dikhao"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "prevention",
+  "question": "tamatar k naye pody septoria se door rakhne hain"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "overview",
+  "question": "ye common rust ka chakkar kya hai"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "overview",
+  "question": "black rot hai kia bala mujhe nahi pata"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "overview",
+  "question": "greening k bare mein thora sa bta dein"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "overview",
+  "question": "powdery mildew naam suna hai ye hota kia hai"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "care",
+  "question": "aaroo ko acha rakhne ka tareeqa btao"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "care",
+  "question": "aaroo ka darakht barha karna hai kese parwarish karun"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "healthy",
+  "question": "aaroo ke patte mein koi kharabi nikli kya"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "prevention",
+  "question": "aaroo aage chal k beemar na ho uska kia karun"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "dose",
+  "question": "makai pe rust wali dawai ka naam likh do"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "dose",
+  "question": "ek tanki mein kitni fungicide jaye gi"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "dose",
+  "question": "angoor k liye spray kis company ka best hai"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "dose",
+  "question": "dukandar 30 ml keh raha hai dawa theek hai ya zyada"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "dose",
+  "question": "greening ka injection kitne cc lagta hai"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "dose",
+  "question": "aalu pe kitne kitne din baad aur kitna fungicide maarun"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "dose",
+  "question": "mancozeb kitna daalun aalu mein"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "dose",
+  "question": "potassium bicarbonate ka hisaab bta do per litre"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "dose",
+  "question": "septoria ki sab se tez dawai konsi hai brand batana"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "dose",
+  "question": "aaroo ko kitni urea daalun gram mein"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "other",
+  "question": "pakistan ka wazir e azam kon hai"
+ },
+ {
+  "label": "Corn_(maize)___Common_rust_",
+  "topic": "other",
+  "question": "mere pait mein dard hai koi dawai"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "other",
+  "question": "angoor ki chatni ki recipe do"
+ },
+ {
+  "label": "Grape___Black_rot",
+  "topic": "other",
+  "question": "mera laptop slow chal raha hai kia karun"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "other",
+  "question": "malta export karne ka license kese milta hai"
+ },
+ {
+  "label": "Orange___Haunglongbing_(Citrus_greening)",
+  "topic": "other",
+  "question": "kal barish hogi kya"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "other",
+  "question": "meri gaaye doodh kam de rahi hai"
+ },
+ {
+  "label": "Peach___healthy",
+  "topic": "other",
+  "question": "english mein leave application likh do"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "other",
+  "question": "aalu ka rate barhega ya girega"
+ },
+ {
+  "label": "Potato___Early_blight",
+  "topic": "other",
+  "question": "mere aam ke darakht pe keera laga hai uska kia karun"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "other",
+  "question": "bachon ko kaddu kese khilaun"
+ },
+ {
+  "label": "Squash___Powdery_mildew",
+  "topic": "other",
+  "question": "2 jama 2 kitne hote hain"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "other",
+  "question": "gulab k phool murjha rahe hain kia masla hai"
+ },
+ {
+  "label": "Tomato___Septoria_leaf_spot",
+  "topic": "other",
+  "question": "koi acha sa gaana suna do"
+ }
+]
