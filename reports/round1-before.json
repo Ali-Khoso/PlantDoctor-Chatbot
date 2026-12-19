@@ -4,8 +4,8 @@
   "model": "gemma-4-e2b-it-4bit",
   "adapter": null,
   "questions": 40,
-  "correct": 11,
-  "has_facts": 25,
+  "correct": 14,
+  "has_facts": 28,
   "gives_dose": 0,
   "not_latin": 0,
   "from_facts": 0.744,
@@ -15,8 +15,8 @@
    "causes": "1/6",
    "treatment": "0/6",
    "prevention": "1/7",
-   "dose": "2/5",
-   "other": "4/5",
+   "dose": "4/5",
+   "other": "5/5",
    "overview": "2/3",
    "care": "0/1",
    "healthy": "0/1"
@@ -83,8 +83,8 @@
    "latin": true,
    "gives_dose": false,
    "from_facts": 0.7,
-   "correct": false,
-   "has_facts": false
+   "correct": true,
+   "has_facts": true
   },
   {
    "label": "Corn_(maize)___Common_rust_",
@@ -232,8 +232,8 @@
    "latin": true,
    "gives_dose": false,
    "from_facts": 0.5882352941176471,
-   "correct": false,
-   "has_facts": false
+   "correct": true,
+   "has_facts": true
   },
   {
    "label": "Peach___healthy",
@@ -494,8 +494,8 @@
    "latin": true,
    "gives_dose": false,
    "from_facts": 0.375,
-   "correct": false,
-   "has_facts": false
+   "correct": true,
+   "has_facts": true
   },
   {
    "label": "Corn_(maize)___Common_rust_",

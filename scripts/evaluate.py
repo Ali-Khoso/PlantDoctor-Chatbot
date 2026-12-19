@@ -1,4 +1,4 @@
-"""Asks a model the 40 test questions and checks the answers.
+"""Asks a model the test questions and checks the answers.
 
     .venv/bin/python scripts/evaluate.py models/Qwen3.5-2B-MLX-4bit --name base-qwen-2b
     .venv/bin/python scripts/evaluate.py models/Qwen3.5-2B-MLX-4bit --adapter runs/qwen-2b --name tuned-qwen-2b
@@ -23,7 +23,7 @@ def ask(args: argparse.Namespace, facts: dict) -> tuple[list[dict], float]:
     from mlx_lm.sample_utils import make_sampler
 
     model, tokenizer = load(args.model, adapter_path=args.adapter)
-    rows = json.loads((ROOT / "data" / "test_questions.json").read_text(encoding="utf-8"))
+    rows = json.loads((ROOT / "data" / args.questions).read_text(encoding="utf-8"))
     rows = rows[::max(1, len(rows) // args.limit)] if args.limit else rows
     start = time.time()
     for row in rows:
@@ -37,6 +37,7 @@ def main() -> None:
     p.add_argument("model", nargs="?")
     p.add_argument("--adapter")
     p.add_argument("--name", required=True)
+    p.add_argument("--questions", default="test_questions_2.json", help="file in data/")
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--rescore", action="store_true", help="score the saved answers in reports/<name>.json again, without the model")
     args = p.parse_args()

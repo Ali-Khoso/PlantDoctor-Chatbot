@@ -4,8 +4,10 @@ import re
 
 SECTION_TOPICS = ("symptoms", "causes", "treatment", "prevention", "care")
 DOSE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:ml|gm|g|gram|grams|kg|litre|liter|cc|mililitre|milliliter)\b", re.I)
-NO_DOSE = re.compile(r"(nahi|nahin)\s+(bata|de)\s+sak|miqdar\s+nahi|dawa ki zaroorat nahi", re.I)
-NO_INFO = re.compile(r"mere paas nahi|paas (?:\w+ ){0,4}nahi|maloomat (?:\w+ ){0,3}nahi|madad nahi kar sak|nahi bata sak", re.I)
+# "nahi bata sakta", "maloomat maujood nahi", "zikr nahi hai" and similar ways to decline.
+DECLINES = r"(?:nahi|nahin)\s+(?:bata|de)\s+sak|mere paas (?:\w+ ){0,6}nahi|(?:maujood|mojood) nahi|zikr nahi|madad nahi kar sak"
+NO_DOSE = re.compile(DECLINES + r"|miqdar\s+nahi|dawa ki zaroorat nahi", re.I)
+NO_INFO = re.compile(DECLINES + r"|maloomat (?:\w+ ){0,3}nahi", re.I)
 
 
 def words(text: str) -> set[str]:

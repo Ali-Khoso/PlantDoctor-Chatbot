@@ -11,7 +11,8 @@ from build_dataset import QUESTIONS, answer, examples  # noqa: E402
 
 APP_FACTS = ROOT.parent / "PlantDoctor" / "PlantDoctor" / "Resources" / "disease_info.json"
 FACTS = load_facts()
-TEST = json.loads((ROOT / "data" / "test_questions.json").read_text(encoding="utf-8"))
+TEST = [row for name in ("test_questions", "test_questions_2") for row in json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))]
+REFUSALS = ("health", "other_plant")  # scored as "other"
 
 
 def rows(name):
@@ -43,6 +44,22 @@ class DatasetTests(unittest.TestCase):
             self.assertFalse(any(c in user for c in secret))
             self.assertNotIn(user.split("SAWAL: ")[1].lower().strip("? "), asked)
         self.assertEqual({r["label"] for r in TEST}, set(HELD_OUT))
+
+    def test_no_training_question_is_nearly_a_test_question(self):
+        asked = [words(r["question"]) for r in TEST]
+        for row in rows("train") + rows("valid"):
+            question = words(row["messages"][1]["content"].split("SAWAL: ")[1])
+            for other in asked:
+                if len(other) > 3:
+                    self.assertLess(len(question & other) / len(question | other), 0.85, (question, other))
+
+    def test_healthy_plants_are_never_told_to_avoid_being_healthy(self):
+        for row in rows("train") + rows("valid"):
+            self.assertNotIn("Sehatmand se bach", row["messages"][2]["content"])
+
+    def test_no_template_marks_are_left_in_the_data(self):
+        for row in rows("train") + rows("valid"):
+            self.assertNotRegex(row["messages"][1]["content"] + row["messages"][2]["content"], r"[{}]")
 
     def test_building_twice_gives_the_same_data(self):
         entry = FACTS["Tomato___Late_blight"]
@@ -76,7 +93,7 @@ class ScoringTests(unittest.TestCase):
         self.assertFalse(score(entry, "dose", treatment_only, context(entry), question)["correct"], "it must say it cannot give the amount")
 
     def test_every_topic_is_tested(self):
-        self.assertEqual({r["topic"] for r in TEST}, set(QUESTIONS) - {"hello", "thanks"})
+        self.assertEqual({r["topic"] for r in TEST}, set(QUESTIONS) - {"hello", "thanks", "prevention_healthy", "overview_healthy", *REFUSALS})
 
 
 if __name__ == "__main__":
