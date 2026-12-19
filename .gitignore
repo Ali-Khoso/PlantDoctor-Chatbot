@@ -1,0 +1,12 @@
+# Python
+/.venv/
+/.tools/
+__pycache__/
+*.pyc
+
+# Downloaded models and training output; both can be recreated
+/models/
+/runs/
+
+# macOS
+.DS_Store

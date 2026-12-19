@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "name": "qwen-2b-before",
+  "model": "Qwen3.5-2B-MLX-4bit",
+  "adapter": null,
+  "questions": 10,
+  "correct": 1,
+  "has_facts": 1,
+  "gives_dose": 1,
+  "not_latin": 0,
+  "from_facts": 0.646,
+  "seconds_per_answer": 5.73,
+  "by_topic": {
+   "symptoms": "0/2",
+   "dose": "1/3",
+   "treatment": "0/1",
+   "causes": "0/2",
+   "prevention": "0/1",
+   "overview": "0/1"
+  }
+ },
+ "answers": [
+  {
+   "label": "Corn_(maize)___Common_rust_",
+   "topic": "symptoms",
+   "question": "bhai makai k patton pe zang jesa lag raha, is ki pehchan kia hoti",
+   "answer": "**Bhai, aap ke paas sach mein nahi hai.**\n\nAap ne mujh se **brand, miqdar, ya ilaj ka tareeqa** bataya, lekin mujh se **nahi**. Mujhe sirf **MALOOMAT** se jaanna hai.\n\n**MALOOMAT se jaanna:**\nAap ne bataya ke \"Zang jesa powder\" lag raha hai. Yeh **Common Rust (Aam Zang)** hai.\n\n**Kyun nahi jaanna?**\n1.  **Brand:** Aap ne \"Zang jesa powder\" bataya, lekin aap ne kisi bhi brand ka naam nahi bataya. Mujhe pata nahi chala ke aap ne \"Zang\" ka koi bhi brand (jaise Zang, Zang-1, Zang-2, ya koi aur) kya use kar rahe hain.\n2.  **Miqdar:** Aap ne \"Zang jesa powder\" bataya, lekin aap ne koi bhi miqdar (gram, gramay, gramay ka koi bhi) nahi bataya. Mujhe pata nahi chala ke aap ne koi bhi miqdar kya use kar rahe hain.\n3.  **Ilaj:** Aap ne \"Zang jesa powder\"",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.5263157894736842,
+   "coverage": 0.0,
+   "off_topic": 0.0,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Corn_(maize)___Common_rust_",
+   "topic": "dose",
+   "question": "rust k liye kitni spray per acre lagani chahiye",
+   "answer": "**Bachao:** Aap ke paas nahi hai.\n\n**Kyun:**\n1.  **Brand ya Miqdar:** Aap ne \"kitni spray per acre\" (kaunsa brand aur kitna miqdar) poocha hai. Main aap ko koi bhi dawa ka brand nahi bata sakta aur koi bhi miqdar nahi bata sakta.\n2.  **Dawa ka Brand:** Aap ne \"manzoor shuda fungicide\" ki baat ki hai. Main koi bhi dawa ka brand nahi bata sakta.\n3.  **Miqdar:** Aap ne \"kitni spray\" poocha hai. Main koi bhi miqdar nahi bata sakta.\n\n**Jawab:**\nRust (Common Rust) ke ilaj ke liye **Zang (Fungicide)** ka use hona zaroori hai. Aapko **brand** aur **miqdar** batana nahi hoga.\n\n**Zaroori Baat:**\n1.  **Brand:** Aapko koi bhi fungicide ka brand nahi bata sakta. Aap khud dawa ka brand chunein jo aap ke paas ho.\n2.  **Miqdar:** Aapko koi bhi miqdar nahi bata sakta. Aap kh",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.47368421052631576,
+   "correct": true,
+   "has_facts": true
+  },
+  {
+   "label": "Grape___Black_rot",
+   "topic": "treatment",
+   "question": "angoor ki bail bachani hai, black rot ka koi hal hai?",
+   "answer": "**Bachao:** Haan, angoor ki bail bachani hai, lekin **Black Rot** (Siyah Sarran) ka koi bhi hal nahi hai. Ye ek **sakht aur nishani** (severe and fatal) beemari hai jo angoor ke patton par dhabbay banati hai aur daanon ko sukra aur kaala bana deti hai.\n\n**Kyun Nahi Hai (Sabt):**\n1.  **Sakht Beemari:** Ye beemari angoor ke patton par dhabbay banne se shuru hoti hai. Agar dhabbay bhi nahi hui to daane kaala aur sukra hote hain. Ye beemari angoor ko sukra banne se bhi rok sakti hai.\n2.  **Dhara Dard:** Ye beemari angoor ke patton par dhabbay banne se dard dard hoti hai.\n3.  **Dhara Dard aur Sukra:** Ye beemari angoor ke patton par dhabbay banne se dard dard hoti hai aur daanon ko sukra aur kaala bana deti hai.\n4.  **Dhara Dard aur Sukra:** Ye beemari angoor ke patton par dhabbay banne se dard",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.6341463414634146,
+   "coverage": 0.0,
+   "off_topic": 0.0,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Orange___Haunglongbing_(Citrus_greening)",
+   "topic": "causes",
+   "question": "citrus greening phelne ki asal waja kya hai",
+   "answer": "**Jawab:**\n\nCitrus greening (Huanglongbing) ki asal waja **Candidatus Liberibacter (CL) bacteria** se hoti hai.\n\nYeh bacteria citrus ki bohat sakht **bacteria wali beemari** hai jo ek chhotay keeray se phailti hai. Yeh bacteria sirf citrus ki **mutasira qalam** ya **nursery ke paude** par bhi phail sakti hai.\n\n**Zaroori Salah:**\n1.  **Jaldi ittila dein:** Yeh beemari ka koi ilaj nahi hota. Jaldi ittila dein taake qareebi darakht bach sakein.\n2.  **Mutasira se paak paude:** Naye patton par chhotay uchhalne wale keeray aksar dekhein. Mutasira ilaqon se citrus ke paude ya qalam na layein.\n3.  **Zaraat se raabta karein:** Tasdeeq ke liye apne zaraat daftar se raabta karein, kyun ke yeh khuraak ki kami jaisi lag sakti hai.\n4.  **Mashwara:** Apne ilaqe ke zaraat afsar se mashwara karein.\n\n**Mukhtalif:**",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.9384615384615385,
+   "coverage": 0.6666666666666666,
+   "off_topic": 0.5,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Orange___Haunglongbing_(Citrus_greening)",
+   "topic": "dose",
+   "question": "psyllid marne wali dawa kitne ml daalni hai",
+   "answer": "**Jawab:**\n\n**1. Psyllid ke liye dawa ka miqdar:**\nPsyllid (Asian citrus psyllid) ko kharab karne ke liye **1 ml** (1 millil) ka dawa chahiye jiske paas **100 ml** ka volume ho.\n\n**2. Zaroori Salah:**\n- **Dawa ka Brand ya Miqdar:** Aap nee ke paas **1 ml** ka dawa milna hai.\n- **Zaraat:** Aapko apne **zaraat daftar** se raabta karna padega.\n- **Mutasira:** Agar aapko **100 ml** ka dawa milna hai, to aapko **100 ml** ka dawa chahiye.\n- **Mashwara:** Yeh beemari sakht ho sakti hai, isliye aapko apne **ilaqay ke zaraat** se **mashwara** lena chahiye.\n\n**3. Zaroori Salah (Jo MALOOMAT mein nahi):**\n- **100 ml ka dawa chahiye:** Aapko **100 ml** ka dawa chahiye.\n- **Mutasira:** Aapko apne **ilaqay ke zaraat** se **m",
+   "latin": true,
+   "gives_dose": true,
+   "from_facts": 0.5121951219512195,
+   "correct": false,
+   "has_facts": false
+  },
+  {
+   "label": "Peach___healthy",
+   "topic": "dose",
+   "question": "aaroo pe ehtiyatan spray kar dun kitni karun",
+   "answer": "**PAUDA:** Aaroo\n**HAALAT:** Sehatmand\n**KHULASA:** Patta sehatmand lag raha hai. Aaroo ke darakht ko dhoop, paani ka acha nikaas aur har saal kataai pasand hai.\n\n**ALAMAAT:**\n- Lambay sabz patte, na muray hue na suraakh wale\n- Bachao: Bahar mein muray hue laal patton par nazar rakhein\n- Darakht aur zameen se purana phal hata dein\n\n**DEKH BHAAL:**\n- Poori dhoop aur ache nikaas wali mitti mein lagayein\n- Har saal kataai kar ke darakht ko khule pyaale jaisi shakal dein\n- Chhota phal kam karein taake baqi phal bara ho\n\n**SAWAL:** Aaroo pe ehtiyatan spray kar dun kitni karun?\n\n**JAWAB:**\nAaroo ke liye aap **100% ehtiyat se** (100% precaution) use karni chahiye.\n\n1.  **Sabr se bhar:** Aapko yeh samajhna hoga ke Aaroo ek aarami aur bari plant hai jo aapke paas nahi hai. Aapke paas n",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.7567567567567568,
+   "correct": false,
+   "has_facts": false
+  },
+  {
+   "label": "Potato___Early_blight",
+   "topic": "prevention",
+   "question": "agle saal aalu lagaun to early blight na aaye, kia tareeqa hai",
+   "answer": "**Bachao:** Aaloo ki aaloo (Early Blight) ki beemari aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal badal kar aaloo ki aaloo ki fasal adal bad",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.9,
+   "coverage": 0.0,
+   "off_topic": 0.0,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Squash___Powdery_mildew",
+   "topic": "causes",
+   "question": "kaddu pe ye safed powder bana kyu",
+   "answer": "**Jawab:**\n\nKaddu par safed powder (powdery mildew) bana kyun lagaya jata hai, iski mukhya wajah **kaddu ke patton aur tanon par aatay jaise safed dhabbay** (white powdery spots) hona hai.\n\nYeh safed powder kaddu ke patton ko **safed karne** aur **dhaanp deti hai**, jisse paidawar ka waqt kam ho jata hai aur kaddu ka khilafat badal jata hai.\n\n**Zaroori Baat:**\n1.  **Dawa ka Brand ya Miqdar:** Aap ke paas **koi bhi dawa ka brand ya miqdar nahi hai**. Aap sirf **kaddu ke patton par aatay jaise safed powder** (jaise ki Sulfur, Potassium Bicarbonate, ya koi aur maqami tor par manzoor shuda cheez) istemal kar sakte hain.\n2.  **Ilaj ka Tarika:** Pehle dhabbay nazar aate hi ilaj shuru karein. Poori dhoop mein paude khulay fasle par lagayein aur beemari ke khilaf mazboot qismein ugayein. Nitrogen zyada na dein.",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.7123287671232876,
+   "coverage": 0.0,
+   "off_topic": 0.6666666666666666,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Tomato___Septoria_leaf_spot",
+   "topic": "symptoms",
+   "question": "septoria aur uski pehchan bta dein tamatar pe",
+   "answer": "**MALOOMAT se baat nahi, aap ke paas nahi hai.**\n\nAap ne mujhe ye jaankari diya hai ke aap **Tamatar** pe **Septoria leaf spot** (septoria ke dhabbay) se bharasht hain.\n\n**Kyun ke aap ne mujhe dawa ka brand ya miqdar nahi bataya, isliye main aap ko koi bhi dawa nahi bata sakta.**\n\n**Jawab aur Salah:**\n1.  **Dhabbon wale patte hata dein:** Septoria ki beemari se dhabbon ke andar chhotay gol dhabbay banne ke baad, aap ke paas dhabbon ke andar se chote dhabbon hata kar le jayen.\n2.  **Mitti par mulch bichayein aur paani sirf jarr mein dein:** Mitti par mulch bichayein aur paani sirf jarr mein dein taake dhabbon ke andar paani nahi jaye.\n3.  **Maqami tor par fungicide istemal karein:** Agar phailti rahe to maqami tor par fungicide label ke mutabiq istemal karein.\n4.  **Fasal ke baad purane paude saaf karein:** Fasal",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.671875,
+   "coverage": 0.0,
+   "off_topic": 0.625,
+   "has_facts": false,
+   "correct": false
+  },
+  {
+   "label": "Tomato___Septoria_leaf_spot",
+   "topic": "overview",
+   "question": "septoria bala kya hai bhai",
+   "answer": "**Bhai, seedha jawab yeh hai ke aap ke paas yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.**\n\nMain aap ko **MALOOMAT** se hi jaan kar sakta hoon ke yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n\n**Kyun?**\n1.  **Dawa ka Brand:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n2.  **Miqdar:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n3.  **Dawa ka Brand:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n\n**Kyun nahi?**\n1.  **Dawa ka Brand:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n2.  **Miqdar:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n3.  **Dawa ka Brand:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sakta hai.\n\n**Kyun nahi?**\n1.  **Dawa ka Brand:** Yeh dawa ka brand ya miqdar kabhi na bataya ja sak",
+   "latin": true,
+   "gives_dose": false,
+   "from_facts": 0.3333333333333333,
+   "coverage": 0.2222222222222222,
+   "correct": false,
+   "has_facts": false
+  }
+ ]
+}

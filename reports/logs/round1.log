@@ -1,0 +1,88 @@
+[20:21] 1/2 Training, 600 steps
+Loading pretrained model
+Loading datasets
+Training
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           /Users/alikhoso/Downloads/Plant Doctor Project IOS                                                │
+│  app/PlantDoctor-Chatbot/models/gemma-4-e2b-it-4bit                                                                  │
+│    type            lora · 16 layers · rank 8                                                                         │
+│    dataset         /Users/alikhoso/Downloads/Plant Doctor Project IOS app/PlantDoctor-Chatbot/data                   │
+│    optimizer       adam · lr 2.0e-04                                                                                 │
+│    batch · iters   1 · 600                                                                                           │
+│    max seq         1,024                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.147% (6.816M/4628.569M)
+  iter   train_loss     tok/s     tokens
+     1    val 2.130    28.61s
+    20    1.174 ▼       19      1.1k
+    40    0.595 ▼       21      2.2k
+  save  0000050_adapters.safetensors
+    60    0.358 ▼       24      3.6k
+    80    0.290 ▼       24      4.9k
+   100    0.494 ▲       19      5.9k
+  save  0000100_adapters.safetensors
+   120    0.175 ▼       22      7.1k
+   140    0.518 ▲       24      8.4k
+  save  0000150_adapters.safetensors
+   160    0.377 ▼       22      9.6k
+   180    0.275 ▼       21     10.8k
+   200    val 0.161    34.02s
+   200    0.139 ▼       20     11.9k
+  save  0000200_adapters.safetensors
+   220    0.302 ▲       21     13.1k
+   240    0.403 ▲       19     14.2k
+  save  0000250_adapters.safetensors
+   260    0.209 ▼       19     15.3k
+   280    0.208 ▼       18     16.4k
+   300    0.501 ▲       18     17.4k
+  save  0000300_adapters.safetensors
+   320    0.308 ▼       19     18.5k
+   340    0.297 ▼       19     19.6k
+  save  0000350_adapters.safetensors
+   360    0.295 ▼       19     20.8k
+   380    0.159 ▼       20     21.9k
+   400    val 0.071    32.63s
+   400    0.128 ▼       21     23.1k
+  save  0000400_adapters.safetensors
+   420    0.055 ▼       19     24.3k
+   440    0.095 ▲       23     25.7k
+  save  0000450_adapters.safetensors
+   460    0.081 ▼       19     26.9k
+   480    0.062 ▼       19     28.0k
+   500    0.050 ▼       22     29.3k
+  save  0000500_adapters.safetensors
+   520    0.034 ▼       21     30.6k
+   540    0.050 ▲       22     31.9k
+  save  0000550_adapters.safetensors
+   560    0.056 ▲       20     33.1k
+   580    0.041 ▼       21     34.4k
+   600    val 0.047    35.28s
+   600    0.067 ▲       18     35.6k
+  save  0000600_adapters.safetensors
+train ██████████████████████████████ 100% ·   600/600
+peak memory 4.3 GB
+[20:52] 2/2 Testing the trained model on 40 questions
+{
+ "name": "tuned-gemma-e2b",
+ "model": "gemma-4-e2b-it-4bit",
+ "adapter": "runs/gemma-e2b",
+ "questions": 40,
+ "correct": 26,
+ "has_facts": 26,
+ "gives_dose": 0,
+ "not_latin": 0,
+ "from_facts": 0.883,
+ "seconds_per_answer": 1.81,
+ "by_topic": {
+  "symptoms": "2/6",
+  "causes": "5/6",
+  "treatment": "4/6",
+  "prevention": "6/7",
+  "dose": "3/5",
+  "other": "2/5",
+  "overview": "3/3",
+  "care": "0/1",
+  "healthy": "1/1"
+ }
+}
+[20:53] Finished, exit 0

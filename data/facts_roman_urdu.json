@@ -1,0 +1,332 @@
+{
+  "Apple___Apple_scab": {
+    "plant": "Seb", "name": "Apple scab (seb ka khurand)",
+    "overview": "Yeh phaphoondi ki beemari hai jo patton aur phal par gehray, makhmali dhabbay banati hai. Yeh thande aur geelay bahar ke mausam mein sab se zyada phailti hai.",
+    "symptoms": ["Patton par zaitooni sabz se kaale makhmali dhabbay", "Patte peelay ho kar waqt se pehle gir jate hain", "Phal par gehray, khurdure ya phatay hue nishan"],
+    "causes": ["Venturia inaequalis naami phaphoondi, jo giray hue patton mein sardiyan guzarti hai", "Bahar mein patton ka der tak geela rehna"],
+    "treatment": ["Giray hue patte aur mutasira phal jama kar ke talf karein", "Ghani shaakhen kaatein taake patte jaldi khushk hon", "Agar beemari har saal aaye to kaliyan khulne ke waqt se seb ke liye maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Scab ke khilaf mazboot (resistant) qismein lagayein", "Paani jarr mein dein, patton par nahi", "Har khizan mein giray hue patte saaf karein"],
+    "care": []
+  },
+  "Apple___Black_rot": {
+    "plant": "Seb", "name": "Black rot (siyah sarran)",
+    "overview": "Yeh phaphoondi ki beemari hai jo patton par dhabbay banati hai, phal ko sarrati hai aur shaakhon par dhansay hue zakham karti hai.",
+    "symptoms": ["Patton par jamni kinare aur halke bhooray darmiyan wale dhabbay, jaise maindak ki aankh", "Phal par bhoori se kaali sarran, aksar gol daairon mein", "Shaakhon par dhansay hue laal bhooray zakham"],
+    "causes": ["Botryosphaeria obtusa naami phaphoondi", "Darakht par chhori hui sookhi lakri aur purana sookha phal", "Zakham aur kamzori, jin se phaphoondi andar jati hai"],
+    "treatment": ["Khushk mausam mein sookhi aur zakhmi shaakhen kharab hissay se kaafi neeche se kaat dein", "Darakht aur zameen se tamam sookha, sukra hua phal hata dein", "Kati hui shaakhen paas chhorne ke bajaye talf karein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Har darakht ke baad kaatne ke auzaar saaf karein", "Darakht ko paani aur khaad waqt par dein taake woh kamzor na ho", "Tanay ki chhaal ko chot se bachayein"],
+    "care": []
+  },
+  "Apple___Cedar_apple_rust": {
+    "plant": "Seb", "name": "Cedar apple rust (seb ka zang)",
+    "overview": "Yeh zang wali phaphoondi hai jise apni zindagi ka chakkar poora karne ke liye seb aur juniper (cedar) dono darakht chahiye hote hain.",
+    "symptoms": ["Patte ke ooper chamakdar peelay narangi dhabbay", "Patte ke neeche chhoti nali jaisi ubhaar", "Zyada hamla ho to patte jaldi girte hain"],
+    "causes": ["Gymnosporangium juniperi-virginianae naami phaphoondi", "Qareeb lagay hue juniper ya red cedar ke darakht", "Geela aur halka thanda bahar ka mausam"],
+    "treatment": ["Jahan mumkin ho zyada dhabbon wale patte tor dein", "Sardiyon ke aakhir mein qareebi juniper se zang ki gaanthein kaat dein", "Jahan zang aam ho, bahar mein maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Zang ke khilaf mazboot seb ki qismein lagayein", "Seb ko juniper ke qareeb na lagayein", "Bahar mein patte baqaidgi se dekhein"],
+    "care": []
+  },
+  "Apple___healthy": {
+    "plant": "Seb", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Seb ke darakht achi roshni, khuli shaakhon aur musalsal dekh bhaal se behtar rehte hain.",
+    "symptoms": ["Yaksaan sabz patte, baghair dhabbon ya murne ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Khizan mein giray hue patte aur phal saaf karein", "Bahar mein har haftay patte dekhein"],
+    "care": ["Darakht ko rozana kam az kam chhay ghante dhoop dein", "Khushk mausam mein gehra paani dein aur darmiyan mein ooper ki mitti sookhne dein", "Har sardi mein kataai karein taake darmiyan khula rahe", "Jarr ke gird mulch bichayein, magar tanay se door rakhein"]
+  },
+  "Blueberry___healthy": {
+    "plant": "Blueberry", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Blueberry ko tezabi mitti aur musalsal nami chahiye hoti hai.",
+    "symptoms": ["Hamwaar sabz patte, baghair dhabbon ya peeli ragon ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Sabz ragon wale peelay patte aam tor par batate hain ke mitti kaafi tezabi nahi", "Jarri bootiyan oopri jarron se door rakhein"],
+    "care": ["Tezabi mitti mein lagayein, pH taqreeban 4.5 se 5.5", "Mitti nam rakhein magar paani kabhi khara na hone dein", "Pine ki chhaal ya patton ka mulch bichayein", "Har sardi mein sab se purani shaakhen nikaal dein"]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "plant": "Cherry", "name": "Powdery mildew (safoofi phaphoondi)",
+    "overview": "Yeh phaphoondi naye patton ko safed powder jaisi teh se dhaanp deti hai aur barhotri sust kar deti hai.",
+    "symptoms": ["Patton aur nayi shaakhon par safed powder jaise dhabbay", "Naye patte mur jate hain ya tairhay lagte hain", "Nayi barhotri kamzor hoti hai"],
+    "causes": ["Podosphaera clandestina naami phaphoondi", "Garam din, nami wali raatein aur ghani shaakhen"],
+    "treatment": ["Zyada mutasira shaakhen kaat kar talf karein", "Shaakhen kam karein taake hawa aur roshni andar aaye", "Agar phailti rahe to sulfur wala ya koi aur maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Nitrogen wali khaad zyada na dein", "Tanay ke neeche se nikalne wali faltu shaakhen hata dein", "Achi hawa ke liye har saal kataai karein"],
+    "care": []
+  },
+  "Cherry_(including_sour)___healthy": {
+    "plant": "Cherry", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Cherry ke darakht ko dhoop, paani ka acha nikaas aur halki kataai pasand hai.",
+    "symptoms": ["Chamakdar sabz patte, saaf kinaron ke saath"],
+    "causes": [], "treatment": [],
+    "prevention": ["Pakte hue phal ko parindon se bachane ke liye jaal lagayein", "Giray hue patte aur phal saaf karein"],
+    "care": ["Poori dhoop aur ache nikaas wali mitti mein lagayein", "Gehra paani dein magar zameen ko paani nikaalne dein", "Infection se bachne ke liye khushk mausam mein kataai karein"]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "plant": "Makai", "name": "Gray leaf spot (surmai dhabbay)",
+    "overview": "Yeh makai ki phaphoondi wali beemari hai jo lambay, chakor surmai dhabbay banati hai. Garam aur nami wale kheton mein paidawar bohat kam kar sakti hai.",
+    "symptoms": ["Ragon ke darmiyan patlay, chakor surmai ya halke bhooray dhabbay", "Dhabbay neeche ke patton se shuru ho kar ooper jate hain", "Dhabbay aapas mein mil jate hain aur poora patta sookh jata hai"],
+    "causes": ["Cercospora phaphoondi, jo makai ki purani baqiyaat mein zinda rehti hai", "Der tak garam aur nami wala mausam", "Har saal usi khet mein makai lagana"],
+    "treatment": ["Dekhein ke dhabbay paude par kitna ooper pohanch gaye hain, khaas tor par tassel nikalne se pehle", "Agar ooper ke patton ko khatra ho to maqami tor par manzoor shuda fungicide ke baray mein poochein", "Fasal kaatne ke baad, jahan munasib ho, mutasira baqiyaat hal chala kar daba dein ya hata dein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Kam az kam ek mausam ghair anaaj wali fasal ke saath adal badal karein", "Beemari ke khilaf mazboot hybrid chunein", "Paude bohat ghane na lagayein"],
+    "care": []
+  },
+  "Corn_(maize)___Common_rust_": {
+    "plant": "Makai", "name": "Common rust (aam zang)",
+    "overview": "Yeh phaphoondi ki beemari hai jo makai ke patton ke dono taraf chhotay laal bhooray daane banati hai.",
+    "symptoms": ["Patte ke dono taraf chhotay, ubhray hue laal bhooray dhabbay", "Zang jaisa powder jo ungliyon par lag jata hai", "Hamla zyada ho to patte peelay ho kar sookh jate hain"],
+    "causes": ["Puccinia sorghi naami phaphoondi, jo hawa se phailti hai", "Thanda ya halka garam mausam, os ya zyada nami ke saath"],
+    "treatment": ["Pakay hue paudon par halke zang ke ilaj ki aam tor par zaroorat nahi hoti", "Chhotay paudon aur ooper ke patton par nazar rakhein", "Agar phool aane se pehle tezi se phailay to maqami tor par manzoor shuda fungicide ke baray mein poochein"],
+    "prevention": ["Zang ke khilaf mazboot hybrid lagayein", "Jaldi kaasht karein taake zang ke mausam se bacha ja sake", "Har haftay fasal ka muaina karein"],
+    "care": []
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "plant": "Makai", "name": "Northern leaf blight (patton ka jhulsao)",
+    "overview": "Yeh phaphoondi ki beemari hai jo makai ke patton par lambay, cigar jaise surmai sabz ya halke bhooray dhabbay banati hai.",
+    "symptoms": ["Lambay, cigar jaise dhabbay, aksar kai centimeter lambay", "Nami wale mausam mein dhabbon par gehray, gard jaise spores", "Patte neeche se ooper ki taraf jalay aur sookhay lagte hain"],
+    "causes": ["Exserohilum turcicum naami phaphoondi, jo makai ki baqiyaat mein zinda rehti hai", "Darmiyana darja hararat aur der tak geela mausam"],
+    "treatment": ["Khet ka muaina karein aur dekhein ke kitne paude aur patte mutasir hain", "Agar phool aane se pehle ya us waqt nazar aaye to maqami tor par manzoor shuda fungicide ke baray mein poochein", "Fasal kaatne ke baad, jahan munasib ho, mutasira baqiyaat hata dein ya hal chala kar daba dein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Beemari ke khilaf mazboot hybrid lagayein", "Makai ko doosri faslon ke saath adal badal kar ke lagayein", "Qataron ke darmiyan hawa guzarne ki jagah chhorein"],
+    "care": []
+  },
+  "Corn_(maize)___healthy": {
+    "plant": "Makai", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Makai poori dhoop, zarkhez mitti aur phool aane ke waqt musalsal paani se behtar ugti hai.",
+    "symptoms": ["Lambay, yaksaan sabz patte, baghair dhaariyon ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Har saal fasal adal badal karein", "Shuruati dhabbon ke liye neeche ke patte har haftay dekhein"],
+    "care": ["Behtar pollination ke liye ek lambi qataar ke bajaye block mein lagayein", "Mitti nam rakhein, khaas tor par jab tassel aur silk nikal rahe hon", "Mitti ke test ke mutabiq nitrogen dein", "Jab paude chhotay hon to jarri bootiyan qaabu mein rakhein"]
+  },
+  "Grape___Black_rot": {
+    "plant": "Angoor", "name": "Black rot (siyah sarran)",
+    "overview": "Yeh phaphoondi ki sakht beemari hai jo angoor ke patton par dhabbay banati hai aur daanon ko sakht, kaala aur sukra hua bana deti hai.",
+    "symptoms": ["Patton par gol halke bhooray dhabbay, gehray kinaron ke saath", "Dhabbon ke andar bohat chhotay kaale nuqtay", "Daane pehle bhooray, phir kaale ho kar sukar jate hain"],
+    "causes": ["Guignardia bidwellii naami phaphoondi", "Garam aur geela mausam, aur bail par chhoray hue purane mutasira daane"],
+    "treatment": ["Mutasira patte aur tamam sukray hue daane hata dein", "Bail ki kataai karein taake dhoop aur hawa andar aaye", "Jahan har saal beemari aati ho, shuruati barhotri se maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Har mausam giray hue daane aur patte saaf karein", "Bail ko zameen se ooper trellis par charhayein", "Paani bail ki jarr mein dein"],
+    "care": []
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "plant": "Angoor", "name": "Esca (black measles)",
+    "overview": "Yeh tanay ki purani beemari hai jo lakri ki kai phaphoondiyon se hoti hai. Iska mukammal ilaj nahi, is liye jaldi sambhalna zaroori hai.",
+    "symptoms": ["Patte ki ragon ke darmiyan peelay ya laal sher jaise dhaariyan (tiger stripe)", "Daanon par chhotay gehray dhabbay", "Garam mausam mein shaakhon ka achanak murjhana"],
+    "causes": ["Lakri sarrane wali kai phaphoondiyan, jo kataai ke zakhmon se andar jati hain", "Purani bailein, aur garmi ya khushki ka dabao"],
+    "treatment": ["Mutasira bailon par nishan lagayein taake unhein yaad rakha ja sake", "Khushk mausam mein sehatmand lakri tak kaatein aur kata hua hissa talf karein", "Jo bailein bohat mutasir hon unhein badal dein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Kataai sardiyon ke aakhir mein aur khushk mausam mein karein", "Har bail ke baad auzaar saaf karein aur baray zakhmon ko mehfooz karein", "Sehatmand, tasdeeq shuda paudon se shuru karein"],
+    "care": []
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "plant": "Angoor", "name": "Leaf blight (patton ka jhulsao)",
+    "overview": "Yeh patton ki phaphoondi wali beemari hai jo aam tor par mausam ke aakhir mein aati hai aur bail ko kamzor karti hai.",
+    "symptoms": ["Patton par be-tarteeb gehray laal se bhooray dhabbay", "Dhabbay mil jate hain aur patta sookh jata hai", "Patte jaldi gir jate hain"],
+    "causes": ["Pseudocercospora vitis naami phaphoondi", "Garam, nami wala mausam aur ghane patte"],
+    "treatment": ["Mutasira patte tor kar talf karein", "Hawa behtar karne ke liye phal ke gird patte kam karein", "Agar phailay to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Mausam ke baad giray hue patte saaf karein", "Paani dete waqt patte geelay na karein", "Bail ko khula rakhne ke liye har saal kataai karein"],
+    "care": []
+  },
+  "Grape___healthy": {
+    "plant": "Angoor", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Angoor ki bail ko dhoop, sahara aur har saal kataai chahiye.",
+    "symptoms": ["Sabz patte, baghair dhabbon, dhaariyon ya powder ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Hawa ke liye phal ke gird patte hata dein", "Nami wale mausam mein patton ke neeche dekhein"],
+    "care": ["Poori dhoop mein mazboot trellis par ugayein", "Har sardi mein achi tarah kataai karein", "Bail jam jaye to gehra magar kam dafa paani dein"]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "plant": "Malta", "name": "Citrus greening (Huanglongbing)",
+    "overview": "Yeh citrus ki bohat sakht bacteria wali beemari hai jo ek chhotay keeray se phailti hai. Iska koi ilaj nahi, is liye jaldi ittila dein taake qareebi darakht bach sakein.",
+    "symptoms": ["Patte par be-tarteeb peelay dhabbay, jo patte ke dono hisson mein mukhtalif hote hain", "Chhota, tairha phal jo sabz rehta hai aur karwa hota hai", "Patli shaakhen aur darakht ki aahista aahista kamzori"],
+    "causes": ["Candidatus Liberibacter bacteria", "Asian citrus psyllid keeray, jo ise ek darakht se doosray tak le jate hain", "Mutasira qalam ya nursery ke paude"],
+    "treatment": ["Tasdeeq ke liye apne zaraat daftar se raabta karein, kyun ke yeh khuraak ki kami jaisi lag sakti hai", "Sehatmand darakhton ko bachane ke liye tasdeeq shuda mutasira darakht hata dein", "Psyllid keeron ko maqami tor par tajweez karda tareeqon se qaabu karein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Sirf tasdeeq shuda, beemari se paak paude khareedein", "Naye patton par chhotay uchhalne wale keeray aksar dekhein", "Mutasira ilaqon se citrus ke paude ya qalam na layein"],
+    "care": []
+  },
+  "Peach___Bacterial_spot": {
+    "plant": "Aaroo", "name": "Bacterial spot (bacteria ke dhabbay)",
+    "overview": "Yeh bacteria ki beemari hai jo patton mein chhotay suraakh aur phal par garhay wale dhabbay banati hai.",
+    "symptoms": ["Patton par chhotay, gehray, kono wale dhabbay", "Dhabbay gir jate hain aur suraakh (shot holes) reh jate hain", "Phal par garhay ya phatay hue dhabbay"],
+    "causes": ["Xanthomonas arboricola pv. pruni naami bacteria", "Garam, geela aur hawa wala mausam", "Kamzor ya retili mitti mein kamzor darakht"],
+    "treatment": ["Khushk mausam mein mutasira tehniyan kaat dein", "Darakht ko mazboot rakhne ke liye khaad aur paani barabar dein", "Maqami tor par manzoor shuda copper spray ke baray mein poochein, kyun ke ghalat istemal se aaroo ke patte kharab ho sakte hain"],
+    "prevention": ["Beemari ke khilaf mazboot qismein chunein", "Ooper se paani dene se bachein", "Khuli jagahon par hawa rokne wale darakht lagayein"],
+    "care": []
+  },
+  "Peach___healthy": {
+    "plant": "Aaroo", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Aaroo ke darakht ko dhoop, paani ka acha nikaas aur har saal kataai pasand hai.",
+    "symptoms": ["Lambay sabz patte, na muray hue na suraakh wale"],
+    "causes": [], "treatment": [],
+    "prevention": ["Bahar mein muray hue laal patton par nazar rakhein", "Darakht aur zameen se purana phal hata dein"],
+    "care": ["Poori dhoop aur ache nikaas wali mitti mein lagayein", "Har saal kataai kar ke darakht ko khule pyaale jaisi shakal dein", "Chhota phal kam karein taake baqi phal bara ho"]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "plant": "Shimla mirch", "name": "Bacterial spot (bacteria ke dhabbay)",
+    "overview": "Yeh bacteria ki beemari hai jo patton aur phal par dhabbay banati hai, aur paude ke bohat se patte gir sakte hain.",
+    "symptoms": ["Chhotay, paani bharay dhabbay jo bhooray ho jate hain", "Peelay patte jo jaldi gir jate hain", "Phal par ubhray hue, khurdure dhabbay"],
+    "causes": ["Xanthomonas bacteria, jo aksar beej ke saath aata hai", "Garam, geela mausam aur paani ke chheentay"],
+    "treatment": ["Zyada mutasira paude aur patte hata dein", "Jab paude geelay hon to unhein haath na lagayein aur un mein kaam na karein", "Maqami tor par manzoor shuda copper spray phailao ko sust kar sakta hai, label ke mutabiq istemal karein"],
+    "prevention": ["Tasdeeq shuda, beemari se paak beej istemal karein", "Do se teen saal us jagah mirch aur tamatar na lagayein", "Paani jarr mein dein"],
+    "care": []
+  },
+  "Pepper,_bell___healthy": {
+    "plant": "Shimla mirch", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Shimla mirch ko garmi, dhoop aur barabar paani pasand hai.",
+    "symptoms": ["Hamwaar, mazboot sabz patte"],
+    "causes": [], "treatment": [],
+    "prevention": ["Mulch bichayein taake mitti ke chheentay patton par na parein", "Patton ke neeche chhotay keeray dekhein"],
+    "care": ["Rozana chhay se aath ghante dhoop dein", "Mitti barabar nam rakhein, paani se bhari hui nahi", "Jab phal bhaari ho to paude ko sahara dein"]
+  },
+  "Potato___Early_blight": {
+    "plant": "Aaloo", "name": "Early blight (agaita jhulsao)",
+    "overview": "Yeh phaphoondi ki aam beemari hai jo gehray, daairon wale dhabbay banati hai, aam tor par pehle purane patton par.",
+    "symptoms": ["Gehray bhooray dhabbay jin mein nishane jaise gol daairay hote hain", "Dhabbon ke gird peela hissa", "Neeche ke patte pehle sookhte hain"],
+    "causes": ["Alternaria phaphoondi, jo mitti aur paudon ki baqiyaat mein zinda rehti hai", "Garam mausam jis mein kabhi geela kabhi khushk ho", "Umar ya khuraak ki kami se kamzor paude"],
+    "treatment": ["Neeche ke mutasira patte tor kar talf karein", "Paudon ko mazboot rakhne ke liye khaad aur paani barabar dein", "Agar beemari ooper charhti rahe to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Do se teen saal fasal adal badal karein", "Sehatmand, tasdeeq shuda beej wale aaloo istemal karein", "Subah paani dein taake patte sookh jayein"],
+    "care": []
+  },
+  "Potato___Late_blight": {
+    "plant": "Aaloo", "name": "Late blight (pichhaita jhulsao)",
+    "overview": "Yeh tezi se phailne wali tabah kun beemari hai jo thande, geelay mausam mein chand dinon mein aaloo ka khet kharab kar sakti hai. Foran qadam uthayein.",
+    "symptoms": ["Patton par baray, gehray, paani bharay dhabbay", "Nami mein patton ke neeche safed, rooi jaisi teh", "Aaloo ke andar bhoori, sakht sarran"],
+    "causes": ["Phytophthora infestans naami water mould", "Thanda, geela mausam", "Mutasira beej wale aaloo aur bachay hue purane paude"],
+    "treatment": ["Mutasira paude foran nikaal kar talf karein. Unhein compost mein na daalein", "Sehatmand paudon ko bachane ke liye manzoor shuda fungicide ke baray mein maqami mashwara lein", "Khudaai se pehle ooper ka hissa poora sookhne dein, aur khushk mitti mein aaloo nikaalein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Tasdeeq shuda beej aur mazboot qismein lagayein", "Aaloo ke ooper mitti charhayein", "Maqami blight ki warning par nazar rakhein"],
+    "care": []
+  },
+  "Potato___healthy": {
+    "plant": "Aaloo", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Aaloo ko narm mitti, barabar paani aur mitti charhane ki zaroorat hoti hai.",
+    "symptoms": ["Bharay hue sabz patte, baghair gehray dhabbon ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Aaloo ko dhaanp kar rakhein taake woh sabz na hon, kyun ke sabz aaloo khana mehfooz nahi", "Har saal lagane ki jagah badlein"],
+    "care": ["Narm, ache nikaas wali mitti mein ugayein", "Paude barhne ke saath tanay ke gird mitti charhayein", "Barabar paani dein, khaas tor par jab aaloo ban rahe hon"]
+  },
+  "Raspberry___healthy": {
+    "plant": "Raspberry", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Raspberry ko dhoop, sahara aur har saal purani shaakhon ki kataai chahiye.",
+    "symptoms": ["Sabz patte, neeche se halke rang ke, baghair dhabbon ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Hawa ke liye qatarein patli rakhein", "Paka hua phal aksar torein"],
+    "care": ["Shaakhon ko saharay se baandhein", "Jo shaakhen phal de chuki hon unhein zameen tak kaat dein", "Phal aane ke waqt paani jarr mein dein"]
+  },
+  "Soybean___healthy": {
+    "plant": "Soybean", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Soybean ko garam mitti, dhoop aur jarri bootiyon par qaabu chahiye.",
+    "symptoms": ["Teen barabar sabz pattiyan, baghair dhabbon ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Makai ya kisi aur anaaj ke saath adal badal karein", "Patte khane wale keeron par nazar rakhein"],
+    "care": ["Garam, ache nikaas wali mitti mein kaasht karein", "Naye kheton mein beej ko sahi rhizobium bacteria lagayein", "Pehle hafton mein jarri bootiyan kam rakhein", "Phaliyan bharne ke waqt acha paani dein"]
+  },
+  "Squash___Powdery_mildew": {
+    "plant": "Kaddu", "name": "Powdery mildew (safoofi phaphoondi)",
+    "overview": "Yeh phaphoondi ki bohat aam beemari hai jo kaddu ke patton ko safed powder se dhaanp deti hai aur paidawar ka waqt kam kar deti hai.",
+    "symptoms": ["Patton aur tanon par aatay jaise safed dhabbay", "Patte peelay, phir bhooray ho kar sookh jate hain", "Phal chhota reh sakta hai ya dhoop se jal sakta hai"],
+    "causes": ["Powdery mildew ki phaphoondi, jo hawa se phailti hai", "Garam khushk din, nami wali raatein aur ghane paude"],
+    "treatment": ["Sab se kharab patte hata dein, magar phal ko saaya dene ke liye kaafi patte rehne dein", "Pehle dhabbay nazar aate hi ilaj shuru karein", "Sulfur, potassium bicarbonate ya koi aur maqami tor par manzoor shuda cheez label ke mutabiq istemal karein"],
+    "prevention": ["Poori dhoop mein paude khulay fasle par lagayein", "Beemari ke khilaf mazboot qismein ugayein", "Nitrogen zyada na dein"],
+    "care": []
+  },
+  "Strawberry___Leaf_scorch": {
+    "plant": "Strawberry", "name": "Leaf scorch (patton ka jhulasna)",
+    "overview": "Yeh phaphoondi ki beemari hai jis se strawberry ke patton par jamni dhabbay bante hain aur patte jalay hue lagte hain.",
+    "symptoms": ["Chhotay, be-tarteeb gehray jamni dhabbay", "Dhabbay mil jate hain aur patte ke kinare mur kar sookh jate hain", "Kamzor paude aur kam phal"],
+    "causes": ["Diplocarpon earlianum naami phaphoondi", "Der tak geela mausam aur ghani kiyariyan"],
+    "treatment": ["Jhulsay hue patte tor kar talf karein", "Kiyari mein paude kam karein taake patte jaldi sookhein", "Agar har saal aaye to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Sprinkler ke bajaye drip se paani dein", "Phal torne ke baad purane patte hata dein", "Har teen se chaar saal baad kiyari nayi karein"],
+    "care": []
+  },
+  "Strawberry___healthy": {
+    "plant": "Strawberry", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Strawberry ko dhoop, mulch aur baqaidgi se phal torna pasand hai.",
+    "symptoms": ["Chamakdar sabz patte, saaf kinaron ke saath"],
+    "causes": [], "treatment": [],
+    "prevention": ["Paka hua phal har chand din baad torein", "Har chand saal baad paude naye karein"],
+    "care": ["Paude ka crown mitti ki satah ke barabar rakh kar lagayein", "Phal saaf rakhne ke liye bhoosay ka mulch bichayein", "Subah jarr mein paani dein", "Faltu runner kaat dein taake paude mazboot rahein"]
+  },
+  "Tomato___Bacterial_spot": {
+    "plant": "Tamatar", "name": "Bacterial spot (bacteria ke dhabbay)",
+    "overview": "Yeh bacteria ki beemari hai jo tamatar ke patton aur phal par bohat se chhotay gehray dhabbay banati hai.",
+    "symptoms": ["Patton par chhotay, gehray, chiknay lagne wale dhabbay", "Dhabbon ke kinare peelay ho sakte hain", "Phal par chhotay, khurdure, khurand jaise dhabbay"],
+    "causes": ["Xanthomonas bacteria, jo beej, paneeri ya purane paudon se aata hai", "Garam, geela mausam aur paani ke chheentay"],
+    "treatment": ["Mutasira patte aur bohat beemar paude hata dein", "Jab paude geelay hon to un mein na jayein", "Maqami tor par manzoor shuda copper spray phailao ko sust kar sakta hai, label ke mutabiq istemal karein"],
+    "prevention": ["Tasdeeq shuda beej ya sehatmand paneeri se shuru karein", "Us jagah agli dafa tamatar aur mirch na lagayein", "Har mausam mein daanday aur auzaar saaf karein"],
+    "care": []
+  },
+  "Tomato___Early_blight": {
+    "plant": "Tamatar", "name": "Early blight (agaita jhulsao)",
+    "overview": "Yeh phaphoondi ki aam beemari hai jo purane patton se shuru ho kar ooper jati hai. Jaldi qadam uthane se aam tor par qaabu mein aa jati hai.",
+    "symptoms": ["Bhooray dhabbay jin mein nishane jaise gol daairay hote hain", "Dhabbon ke gird peelapan", "Neeche ke patte pehle sookh kar girte hain", "Phal ki dandi ke paas gehray, dhansay hue dhabbay"],
+    "causes": ["Alternaria phaphoondi, jo mitti aur purane paudon mein hoti hai", "Garam, nami wala mausam aur geelay patte"],
+    "treatment": ["Neeche ke mutasira patte tor kar talf karein", "Mitti par mulch bichayein taake spores chheenton ke saath ooper na jayein", "Agar phailti rahe to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Paudon ko sahara dein aur darmiyan mein fasla rakhein", "Subah jarr mein paani dein", "Har saal usi jagah tamatar na lagayein"],
+    "care": []
+  },
+  "Tomato___Late_blight": {
+    "plant": "Tamatar", "name": "Late blight (pichhaita jhulsao)",
+    "overview": "Yeh tezi se phailne wali beemari hai jo thande, geelay mausam mein chand dinon mein tamatar ke paude maar sakti hai. Foran qadam uthayein.",
+    "symptoms": ["Patton par baray, gehray, chiknay dhabbay", "Patton ke neeche safed, rooi jaisi teh", "Tanon aur phal par bhooray, sakht dhabbay"],
+    "causes": ["Phytophthora infestans naami water mould", "Thanda, geela mausam, jab spores hawa se aate hain", "Qareeb ke mutasira aaloo ya tamatar ke paude"],
+    "treatment": ["Mutasira paude ukhaar kar thaili mein band karein aur talf karein", "Mutasira paude compost mein na daalein", "Sehatmand paudon ko bachane ke liye manzoor shuda fungicide ke baray mein maqami mashwara lein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Beemari ke khilaf mazboot qismein ugayein", "Patte khushk rakhein aur paudon mein acha fasla rakhein", "Bachay hue purane aaloo aur tamatar ke paude hata dein"],
+    "care": []
+  },
+  "Tomato___Leaf_Mold": {
+    "plant": "Tamatar", "name": "Leaf mold (patton ki phaphoondi)",
+    "overview": "Yeh phaphoondi ki beemari hai jo zyada tar greenhouse aur tunnel mein hoti hai, jahan nami ho aur hawa ruki hui ho.",
+    "symptoms": ["Patte ke ooper halke peelay dhabbay", "Neeche zaitooni sabz, makhmali phaphoondi", "Patte mur kar sookh jate hain aur gir jate hain"],
+    "causes": ["Passalora fulva naami phaphoondi", "Zyada nami aur hawa ki kami"],
+    "treatment": ["Hawa ke raste kholein aur hawa ka guzar behtar karein", "Mutasira patte ehtiyaat se hata dein", "Agar jari rahe to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Nami kam rakhein aur paudon mein acha fasla rakhein", "Greenhouse mein mazboot qismein ugayein", "Har fasal ke baad greenhouse saaf karein"],
+    "care": []
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "plant": "Tamatar", "name": "Septoria leaf spot (septoria ke dhabbay)",
+    "overview": "Yeh phaphoondi ki beemari hai jo neeche ke patton par bohat se chhotay gol dhabbay banati hai aur paude ke patte jharr sakte hain.",
+    "symptoms": ["Bohat se chhotay gol dhabbay, surmai darmiyan aur gehray kinaron ke saath", "Dhabbon ke andar bohat chhotay kaale nuqtay", "Neeche ke patte peelay ho kar gir jate hain"],
+    "causes": ["Septoria lycopersici naami phaphoondi", "Geelay patte aur mitti ke chheentay"],
+    "treatment": ["Neeche ke dhabbon wale patte hata dein", "Mitti par mulch bichayein aur paani sirf jarr mein dein", "Agar phailti rahe to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Fasal ke baad purane tamatar ke paude saaf karein", "Do se teen saal fasal adal badal karein", "Paudon ke gird jarri bootiyan qaabu mein rakhein"],
+    "care": []
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "plant": "Tamatar", "name": "Spider mites (makri jaisi juyein)",
+    "overview": "Yeh chhotay keeray hain, beemari nahi. Yeh patton ke neeche se ras chooste hain aur garam, khushk mausam mein tezi se barhte hain.",
+    "symptoms": ["Poore patte par bareek halke nuqtay", "Patton ke neeche aur tanon ke darmiyan bareek jaala", "Patte kaansi rang ke ho kar sookhte aur girte hain"],
+    "causes": ["Tetranychus urticae naami mite", "Garam, khushk aur gard wala mahol", "Aisi sakht keeray maar dawayein jo mites ke qudrati dushman bhi maar deti hain"],
+    "treatment": ["Patton ke neeche paani ki tez dhaar maarein", "Zyada mutasira patte hata dein", "Paudon ke liye bana insecticidal soap ya paudon ka tail label ke mutabiq istemal karein"],
+    "prevention": ["Garam mausam mein paudon ko acha paani dein", "Ladybird jaise faidemand keeron ko bachayein", "Har haftay patton ke neeche dekhein"],
+    "care": []
+  },
+  "Tomato___Target_Spot": {
+    "plant": "Tamatar", "name": "Target spot (target dhabbay)",
+    "overview": "Yeh garam, nami wale ilaqon ki phaphoondi wali beemari hai jo patton, tanon aur phal par dhabbay banati hai.",
+    "symptoms": ["Bhooray dhabbay, halke darmiyan aur madham daairon ke saath", "Pehle andar aur neeche ke patte mutasir hote hain", "Phal par chhotay, dhansay hue dhabbay"],
+    "causes": ["Corynespora cassiicola naami phaphoondi", "Garam, nami wala mausam aur ghani barhotri"],
+    "treatment": ["Mutasira patte hata dein aur ghani barhotri kam karein", "Paani jarr mein aur din ke shuru mein dein", "Agar phailay to maqami tor par manzoor shuda fungicide label ke mutabiq istemal karein"],
+    "prevention": ["Paudon mein fasla rakhein aur sahara dein", "Fasal ke baad purane paude hata dein", "Fasal adal badal karein"],
+    "care": []
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "plant": "Tamatar", "name": "Yellow leaf curl virus (patte murne ka virus)",
+    "overview": "Yeh virus ki beemari hai jo safed makkhi se phailti hai. Mutasira paude theek nahi ho sakte, is liye safed makkhi par qaabu sab se zaroori hai.",
+    "symptoms": ["Patte ooper ki taraf mur jate hain aur kinare peelay ho jate hain", "Paude chhotay aur jhaari jaise reh jate hain", "Phool gir jate hain aur phal kam banta hai"],
+    "causes": ["Tomato yellow leaf curl virus", "Safed makkhi, jo ise ek paude se doosray tak le jati hai"],
+    "treatment": ["Mutasira paude jaldi nikaal kar thaili mein band karein", "Safed makkhi dhoondne aur kam karne ke liye peelay chipakne wale trap lagayein", "Safed makkhi ke liye maqami tor par manzoor shuda tareeqay ke baray mein poochein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Beemari ke khilaf mazboot qismein istemal karein", "Paneeri ko bareek jaali se dhaanpein", "Woh jarri bootiyan hata dein jin mein safed makkhi chhupti hai"],
+    "care": []
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "plant": "Tamatar", "name": "Tomato mosaic virus",
+    "overview": "Yeh bohat tezi se lagne wala virus hai jo haathon, auzaaron aur beej se phailta hai. Iska koi ilaj nahi, is liye safaai sab se acha bachao hai.",
+    "symptoms": ["Patton par halke aur gehray sabz rang ke milay julay dhabbay", "Patlay, tairhay ya fern jaise patte", "Phal ka barabar na pakna ya andar bhooray nishan"],
+    "causes": ["Tomato mosaic virus", "Aalooda haath, auzaar, beej aur paudon ki baqiyaat"],
+    "treatment": ["Mutasira paude nikaal kar talf karein", "Beemar paudon ko chhoone ke baad haath dhoyein aur auzaar saaf karein", "Mutasira paudon ka beej na rakhein", "Yeh beemari sakht ho sakti hai. Apne ilaqe ke zaraat afsar se mashwara karein"],
+    "prevention": ["Mazboot qismein aur tasdeeq shuda beej istemal karein", "Paudon ke qareeb tambaku istemal na karein", "Pehle sehatmand paudon mein kaam karein"],
+    "care": []
+  },
+  "Tomato___healthy": {
+    "plant": "Tamatar", "name": "Sehatmand",
+    "overview": "Patta sehatmand lag raha hai. Tamatar dhoop, saharay aur barabar paani se behtar rehte hain.",
+    "symptoms": ["Sabz, khulay patte, baghair dhabbon ya murne ke"],
+    "causes": [], "treatment": [],
+    "prevention": ["Nami barabar rakhne ke liye mulch bichayein", "Garam mausam mein haftay mein do dafa patte dekhein"],
+    "care": ["Rozana chhay se aath ghante dhoop dein", "Baqaidgi se jarr mein gehra paani dein", "Paudon ko shuru mein hi sahara ya cage dein", "Sab se neeche ke patte hata dein taake woh mitti ko na chhuein"]
+  }
+}
