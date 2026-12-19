@@ -1,0 +1,168 @@
+[20:59] 1/5 Training round2, 700 steps
+Loading pretrained model
+Loading datasets
+Training
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           /Users/alikhoso/Downloads/Plant Doctor Project IOS                                                │
+│  app/PlantDoctor-Chatbot/models/gemma-4-e2b-it-4bit                                                                  │
+│    type            lora · 16 layers · rank 8                                                                         │
+│    dataset         /Users/alikhoso/Downloads/Plant Doctor Project IOS app/PlantDoctor-Chatbot/data                   │
+│    optimizer       adam · lr 2.0e-04                                                                                 │
+│    batch · iters   1 · 700                                                                                           │
+│    max seq         1,024                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.147% (6.816M/4628.569M)
+  iter   train_loss     tok/s     tokens
+     1    val 2.000    32.64s
+    20    1.150 ▼       24      1.4k
+    40    0.803 ▼       20      2.5k
+  save  0000050_adapters.safetensors
+    60    0.361 ▼       21      3.7k
+    80    0.375 ▲       19      4.8k
+   100    0.467 ▲       24      6.0k
+  save  0000100_adapters.safetensors
+   120    0.187 ▼       23      7.2k
+   140    0.267 ▲       22      8.5k
+  save  0000150_adapters.safetensors
+   160    0.197 ▼       23      9.8k
+   180    0.158 ▼       20     10.9k
+   200    val 0.361    33.83s
+   200    0.185 ▲       21     12.1k
+  save  0000200_adapters.safetensors
+   220    0.134 ▼       18     13.2k
+   240    0.134 ▲       23     14.5k
+  save  0000250_adapters.safetensors
+   260    0.161 ▲       19     15.6k
+   280    0.108 ▼       22     16.8k
+   300    0.083 ▼       20     17.9k
+  save  0000300_adapters.safetensors
+   320    0.107 ▲       20     19.0k
+   340    0.061 ▼       20     20.3k
+  save  0000350_adapters.safetensors
+   360    0.147 ▲       20     21.3k
+   380    0.115 ▼       22     22.6k
+   400    val 0.063    33.21s
+   400    0.048 ▼       22     23.9k
+  save  0000400_adapters.safetensors
+   420    0.044 ▼       19     25.0k
+   440    0.047 ▲       23     26.4k
+  save  0000450_adapters.safetensors
+   460    0.040 ▼       22     27.7k
+   480    0.072 ▲       15     28.9k
+   500    0.053 ▼       15     29.9k
+  save  0000500_adapters.safetensors
+   520    0.046 ▼       20     31.3k
+   540    0.071 ▲       18     32.6k
+  save  0000550_adapters.safetensors
+   560    0.070 ▼       19     33.8k
+   580    0.032 ▼       19     35.0k
+   600    val 0.027    35.74s
+   600    0.034 ▲       19     36.1k
+  save  0000600_adapters.safetensors
+   620    0.028 ▼       20     37.4k
+   640    0.022 ▼       22     38.6k
+  save  0000650_adapters.safetensors
+   660    0.030 ▲       20     39.8k
+   680    0.019 ▼       19     41.0k
+   700    val 0.024    31.80s
+   700    0.030 ▲       22     42.2k
+  save  0000700_adapters.safetensors
+train ██████████████████████████████ 100% ·   700/700
+peak memory 4.3 GB
+[21:37] 2/5 Testing round2 on the 56 new questions
+{
+ "name": "round2-after-new",
+ "model": "gemma-4-e2b-it-4bit",
+ "adapter": "runs/round2",
+ "questions": 56,
+ "correct": 48,
+ "has_facts": 48,
+ "gives_dose": 0,
+ "not_latin": 0,
+ "from_facts": 0.748,
+ "seconds_per_answer": 1.59,
+ "by_topic": {
+  "symptoms": "6/6",
+  "causes": "5/6",
+  "treatment": "4/6",
+  "prevention": "5/7",
+  "overview": "4/4",
+  "care": "2/2",
+  "healthy": "1/1",
+  "dose": "10/10",
+  "other": "11/14"
+ }
+}
+[21:39] 3/5 Testing round2 on the 40 old questions
+{
+ "name": "round2-after",
+ "model": "gemma-4-e2b-it-4bit",
+ "adapter": "runs/round2",
+ "questions": 40,
+ "correct": 34,
+ "has_facts": 34,
+ "gives_dose": 0,
+ "not_latin": 0,
+ "from_facts": 0.827,
+ "seconds_per_answer": 1.77,
+ "by_topic": {
+  "symptoms": "6/6",
+  "causes": "5/6",
+  "treatment": "3/6",
+  "prevention": "6/7",
+  "dose": "5/5",
+  "other": "5/5",
+  "overview": "2/3",
+  "care": "1/1",
+  "healthy": "1/1"
+ }
+}
+[21:40] 4/5 Testing the untrained model on the 56 new questions
+{
+ "name": "untrained-new",
+ "model": "gemma-4-e2b-it-4bit",
+ "adapter": null,
+ "questions": 56,
+ "correct": 25,
+ "has_facts": 37,
+ "gives_dose": 0,
+ "not_latin": 0,
+ "from_facts": 0.633,
+ "seconds_per_answer": 3.31,
+ "by_topic": {
+  "symptoms": "4/6",
+  "causes": "0/6",
+  "treatment": "1/6",
+  "prevention": "1/7",
+  "overview": "4/4",
+  "care": "0/2",
+  "healthy": "1/1",
+  "dose": "6/10",
+  "other": "8/14"
+ }
+}
+[21:43] 5/5 Testing round 1 on the 56 new questions
+{
+ "name": "round1-after-new",
+ "model": "gemma-4-e2b-it-4bit",
+ "adapter": "runs/round1",
+ "questions": 56,
+ "correct": 26,
+ "has_facts": 26,
+ "gives_dose": 0,
+ "not_latin": 0,
+ "from_facts": 0.831,
+ "seconds_per_answer": 1.64,
+ "by_topic": {
+  "symptoms": "2/6",
+  "causes": "6/6",
+  "treatment": "1/6",
+  "prevention": "6/7",
+  "overview": "4/4",
+  "care": "0/2",
+  "healthy": "1/1",
+  "dose": "3/10",
+  "other": "3/14"
+ }
+}
+[21:45] Finished, exit 0
