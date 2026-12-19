@@ -48,7 +48,7 @@ python3.12 -m venv .venv
 .venv/bin/hf download mlx-community/gemma-4-e2b-it-4bit --local-dir models/gemma-4-e2b-it-4bit
 .venv/bin/python scripts/build_dataset.py
 .venv/bin/python scripts/train.py --iters 700 --name round2
-.venv/bin/python scripts/chat.py Tomato___Early_blight --model models/gemma-4-e2b-it-4bit --adapter runs/round2
+.venv/bin/python scripts/chat.py Tomato___Early_blight
 .venv/bin/python -m unittest discover -s tests -t .
 ```
 
