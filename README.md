@@ -38,6 +38,17 @@ Full reports: [round 1](reports/ROUND_1.md), [round 2](reports/ROUND_2.md).
 **Limits.** About 1 answer in 6 is still wrong. The most serious kind gives prevention tips when asked for treatment. The answers and the facts
 have not been reviewed by an agriculture expert or a Roman Urdu editor, so this is a learning project and not advice to act on.
 
+## Download the project
+
+**Clone it with Git:**
+
+```bash
+git clone https://github.com/Ali-Khoso/PlantDoctor-Chatbot.git
+cd PlantDoctor-Chatbot
+```
+
+**Or download it without Git:** click the green **Code** button at the top of this page, choose **Download ZIP**, extract it and open the `PlantDoctor-Chatbot-main` folder.
+
 ## Quick start
 
 Needs a Mac with Apple Silicon, Python 3.12 and about 5 GB of disk. The trained part (`runs/`) is not in the repo, so train it first.
